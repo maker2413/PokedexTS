@@ -6,5 +6,6 @@ This program was created while following along with the course on [[https://www.
 
 To run the Pokedex you will need to do the following:
 #+begin_src shell
-  make run
+  npm install
+  npm run dev
 #+end_src
